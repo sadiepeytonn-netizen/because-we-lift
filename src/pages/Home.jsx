@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import { motion } from 'framer-motion'
 import { business, gyms, membership } from '../data/business.js'
 import { tiers, services, specialties } from '../data/services.js'
 import { generalFaqs } from '../data/content.js'
@@ -15,21 +14,21 @@ export default function Home() {
         <div className="hero__bg" aria-hidden="true"><Photo file="gym-bw.jpg" alt="" eager /></div>
         <div className="container hero__grid">
           <div className="hero__copy">
-            <motion.h1 initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .7, ease: [.2, .7, .2, 1] }}>
+            <h1 className="rise">
               We lift for more <span className="chrome">than just aesthetics.</span>
-            </motion.h1>
-            <motion.p className="hero__lead" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .7, delay: .12 }}>
+            </h1>
+            <p className="hero__lead rise rise--2">
               Personal training, online coaching and nutrition with NASM-certified Coach Bec in Fredericksburg, VA. Fitness that fits into your life, instead of taking it over.
-            </motion.p>
-            <motion.div className="btn-row" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .7, delay: .22 }}>
+            </p>
+            <div className="btn-row rise rise--3">
               <ConsultButton className="btn btn--blue btn--lg" />
               <ApplyButton className="btn btn--chrome btn--lg" />
-            </motion.div>
+            </div>
           </div>
-          <motion.div className="hero__visual" initial={{ opacity: 0, scale: .96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .9, delay: .1 }}>
+          <div className="hero__visual rise rise--v">
             <div className="hero__frame hero__frame--main"><Photo file="spotting-squat.jpg" alt="Coach Bec spotting a client under the squat rack" eager /></div>
             <div className="hero__frame hero__frame--side"><Photo file="bec-and-client-hug.jpg" alt="Coach Bec celebrating with a client at the gym" eager /></div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
