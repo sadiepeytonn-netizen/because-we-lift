@@ -1,0 +1,64 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/coachingservices",
+      "destination": "/coaching",
+      "permanent": true
+    },
+    {
+      "source": "/reviews-1",
+      "destination": "/reviews",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/questions",
+      "destination": "https://reviewsend-server-production.up.railway.app/site/780675be-603a-4ba1-8712-26dec44e9423/faq"
+    },
+    {
+      "source": "/questions/",
+      "destination": "https://reviewsend-server-production.up.railway.app/site/780675be-603a-4ba1-8712-26dec44e9423/faq"
+    }
+  ]
+}
