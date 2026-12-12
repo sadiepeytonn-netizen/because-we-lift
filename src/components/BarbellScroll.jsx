@@ -19,8 +19,8 @@ function Plate({ i, side, progress, label, reduce }) {
   const blue = i % 2 === 0
   return (
     <motion.g style={reduce ? undefined : { x, opacity }}>
-      <rect x={px} y={y} width={PLATE_W} height={h} rx="7" fill={blue ? 'url(#plateBlue)' : 'url(#plateBlack)'} stroke="url(#chrome)" strokeWidth="2.5" />
-      <rect x={px + 6} y={y + 10} width={PLATE_W - 12} height={h - 20} rx="4" fill="none" stroke={blue ? 'rgba(255,255,255,.25)' : 'rgba(80,160,255,.55)'} strokeWidth="1.5" />
+      <rect x={px} y={y} width={PLATE_W} height={h} rx="7" fill={blue ? 'url(#plateBlue)' : 'url(#platePink)'} stroke="url(#chrome)" strokeWidth="2.5" />
+      <rect x={px + 6} y={y + 10} width={PLATE_W - 12} height={h - 20} rx="4" fill="none" stroke="rgba(255,255,255,.3)" strokeWidth="1.5" />
       <text x={px + PLATE_W / 2} y="180" transform={`rotate(-90 ${px + PLATE_W / 2} 180)`} textAnchor="middle" dominantBaseline="central" className="plate-label">{label}</text>
     </motion.g>
   )
@@ -68,8 +68,11 @@ export default function BarbellScroll() {
                 <linearGradient id="plateBlack" x1="0" y1="0" x2="1" y2="0">
                   <stop offset="0" stopColor="#060708" /><stop offset=".5" stopColor="#2a2d31" /><stop offset="1" stopColor="#060708" />
                 </linearGradient>
+                <linearGradient id="platePink" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stopColor="#a8245f" /><stop offset=".5" stopColor="#ff74b1" /><stop offset="1" stopColor="#a8245f" />
+                </linearGradient>
                 <radialGradient id="floorGlow" cx=".5" cy=".5" r=".5">
-                  <stop offset="0" stopColor="rgba(47,134,255,.45)" /><stop offset="1" stopColor="rgba(47,134,255,0)" />
+                  <stop offset="0" stopColor="rgba(255,116,177,.45)" /><stop offset="1" stopColor="rgba(255,116,177,0)" />
                 </radialGradient>
               </defs>
               <motion.ellipse cx="500" cy="370" rx="420" ry="22" fill="url(#floorGlow)" style={reduce ? undefined : { scale: shadow }} />

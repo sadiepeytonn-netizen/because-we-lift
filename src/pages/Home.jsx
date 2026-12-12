@@ -78,6 +78,7 @@ export default function Home() {
             <h2>Rebeca Henderson, <span className="chrome">“Coach Bec.”</span></h2>
             <p>Founder of BecauseWeLift, certified personal trainer, nutrition coach and mobility specialist. She is also a 31-year-old mom of two, so she knows exactly what it takes to balance training with work and family.</p>
             <p>Her coaching is realistic and encouraging, and designed to help you build healthy habits you can actually maintain.</p>
+            <p className="signature" aria-hidden="true">xo, Coach Bec</p>
             <ul className="tags">{specialties.map(s => <li key={s}>{s}</li>)}</ul>
             <Link to="/about" className="btn btn--chrome">Read Bec’s story <Icon name="arrow" /></Link>
           </Reveal>

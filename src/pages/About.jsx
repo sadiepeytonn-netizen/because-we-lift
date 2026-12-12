@@ -18,6 +18,7 @@ export default function About() {
             <p className="big">Not take it over. That belief is the whole reason BecauseWeLift exists.</p>
             <p>As a 31-year-old mother of two, Bec knows what it takes to balance training with work and family. That is why her coaching is realistic, encouraging, and designed to help clients build healthy habits they can actually maintain.</p>
             <p>She helps clients build discipline, confidence and strength, and a body they are proud of, one sustainable step at a time. And because we lift for more than just aesthetics, the work covers the whole picture: fitness, nutrition, mobility, recovery and lifestyle.</p>
+            <p className="signature" aria-hidden="true">xo, Coach Bec</p>
             <div className="btn-row"><ConsultButton /><a className="btn btn--chrome" href={business.social.instagramBec} target="_blank" rel="noopener"><Icon name="instagram" /> @blessed.bec</a></div>
           </Reveal>
         </div>
