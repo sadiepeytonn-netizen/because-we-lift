@@ -37,7 +37,6 @@ export default function About() {
           <p className="eyebrow">Specialties</p>
           <h2>What Bec <span className="chrome">coaches best.</span></h2>
           <ul className="tags tags--center">{specialties.map(s => <li key={s}>{s}</li>)}</ul>
-          <p className="muted mt">Want to fuel your training? Read Bec’s <a href={business.nutritionArticle} target="_blank" rel="noopener">pre- and post-workout nutrition tips</a> on the Fitness:1440 Fredericksburg blog.</p>
         </div>
       </section>
     </>

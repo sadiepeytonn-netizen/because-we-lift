@@ -7,7 +7,7 @@ export default function Locations() {
     <>
       <PageHero eyebrow="Where we train" title="Fredericksburg, Stafford" accent="& Spotsylvania." photo="gym-floor.jpg"
         crumbs={[['Home', '/'], ['Where We Train', '/locations']]}
-        lead="In-person personal training at two local gyms, in-home sessions where available, and online coaching anywhere." />
+        lead="In-person personal training at One Body Training, in-home sessions where available, and online coaching anywhere." />
       <section className="section">
         <div className="container loc-grid">
           {gyms.map((g, i) => (

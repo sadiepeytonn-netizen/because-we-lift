@@ -29,13 +29,13 @@ export const services = [
     lead: 'One-on-one training that is fully customized to your goals and your fitness level, whether you are brand new, coming back after time away, or ready to get serious about strength.',
     body: [
       'Every session is planned around you. Coach Bec builds strength, mobility and pain relief into your training, coaches your form rep by rep, and adjusts the plan as you get stronger.',
-      'Sessions run 30 or 60 minutes and are held in-gym at One Body Training or Fitness:1440 Fredericksburg, or in-home where available. New clients can start with a one-hour movement assessment and consultation.',
+      'Sessions run 30 or 60 minutes and are held in-gym at One Body Training, or in-home where available. New clients can start with a one-hour movement assessment and consultation.',
     ],
     includes: ['30- or 60-minute 1:1 sessions', 'Movement assessment and consultation', 'Form and technique coaching', 'Strength, mobility and pain-relief work', 'Programming that progresses with you', 'Monthly option with 8 in-person sessions'],
     goals: ['Fat loss', 'Lean muscle', 'Strength', 'Mobility', 'Confidence', 'Technique', 'HYROX preparation', 'Overall health'],
     faqs: [
       ['I have never lifted before. Is personal training right for me?', 'Yes. Beginner-friendly programming is one of Coach Bec’s specialties. You will learn every movement step by step, at a pace that fits you.'],
-      ['Where do sessions take place?', 'In-gym at One Body Training (near Costco at Spotsylvania Mall) or Fitness:1440 Fredericksburg (near GEICO on Route 17), or in-home where available.'],
+      ['Where do sessions take place?', 'In-gym at One Body Training (near Costco at Spotsylvania Mall), or in-home where available.'],
       ['How long is a session?', 'Sessions are 30 or 60 minutes. The monthly option includes 8 in-person sessions a month.'],
     ],
   },

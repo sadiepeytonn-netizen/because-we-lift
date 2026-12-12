@@ -58,7 +58,7 @@ const pages = {
   '/store': ['Store & Apparel' + brand, 'BecauseWeLift hoodies and apparel, released in drops. Follow @becausewelift to be first in line.'],
   '/reviews': ['Leave a Review for Coach Bec' + brand, 'Trained with Coach Bec at BecauseWeLift? Leave a Google review or send a testimonial.'],
   '/locations': ['Where We Train: Fredericksburg, Stafford & Spotsylvania' + brand,
-    'In-person personal training at One Body Training (Spotsylvania) and Fitness:1440 Fredericksburg, in-home where available, plus online coaching anywhere.'],
+    'In-person personal training at One Body Training (Spotsylvania), in-home where available, plus online coaching anywhere.'],
   '/faq': ['FAQ' + brand, 'Answers about personal training, online coaching, nutrition, locations, pricing and getting started with BecauseWeLift in Fredericksburg, VA.'],
   '/contact': ['Contact & Free Consultation' + brand, `Book a free consultation with Coach Bec or call/text ${business.phone}. Personal training and coaching in Fredericksburg, VA.`],
 }

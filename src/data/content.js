@@ -7,7 +7,7 @@ export const steps = [
 
 export const generalFaqs = [
   ['Do I need to be in shape before I start?', 'Not at all. Beginner-friendly programming is one of Coach Bec’s specialties, and plenty of clients start after a long time away from the gym. Your plan starts where you are.'],
-  ['Where is training located?', 'In person, Coach Bec trains clients at One Body Training (near Costco at Spotsylvania Mall) and Fitness:1440 Fredericksburg (near GEICO on Route 17), and in-home where available. Online coaching works from anywhere.'],
+  ['Where is training located?', 'In person, Coach Bec trains clients at One Body Training (near Costco at Spotsylvania Mall), and in-home where available. Online coaching works from anywhere.'],
   ['Do you offer online coaching?', 'Yes. Foundation Coaching is fully online, with personalized programming, nutrition guidance, weekly check-ins, unlimited messaging and the BecauseWeLift Coaching App.'],
   ['How much does coaching cost?', 'It depends on the package and how much in-person time you want. Coach Bec will walk you through options during your free consultation. The Blue Subscription membership is $10 a month or $100 a year.'],
   ['Is this only for women?', 'No. Coach Bec is a NASM Women’s Fitness Specialist and women’s fitness is a specialty, but BecauseWeLift coaches everyday people of all backgrounds, plus couples, families, teams and corporate groups.'],

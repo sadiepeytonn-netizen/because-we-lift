@@ -301,7 +301,7 @@ p { margin: 0 0 1em; }
 .review-box p { color: var(--muted); }
 
 /* locations */
-.loc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.loc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 460px)); justify-content: center; gap: 20px; }
 .loc { padding: 30px; border-radius: 18px; background: var(--card); border: 1px solid var(--line); }
 .loc__icon { width: 34px; height: 34px; color: var(--blue); margin-bottom: 12px; }
 .loc h2 { font-size: 2rem; }

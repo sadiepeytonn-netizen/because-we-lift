@@ -33,12 +33,10 @@ export const business = {
     youtube: 'https://www.youtube.com/@BlessedBecYT',
     linktree: 'https://linktr.ee/blessed.bec',
   },
-  nutritionArticle: 'https://www.fitness1440.com/fredericksburgva/fuel-right-lift-hard/',
 }
 
 export const gyms = [
   { name: 'One Body Training', note: 'Near Costco at Spotsylvania Mall', where: 'Spotsylvania, VA' },
-  { name: 'Fitness:1440 Fredericksburg', note: 'Near GEICO on Route 17', where: 'Fredericksburg, VA' },
 ]
 
 export const membership = {
