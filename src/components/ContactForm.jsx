@@ -2,22 +2,28 @@ import { useState } from 'react'
 import { services } from '../data/services.js'
 import { business } from '../data/business.js'
 import { Icon } from './ui.jsx'
+import { sendLead } from '../lib/sendLead.js'
 
-// DEMO MODE: this form sends nothing until the owner approves a destination
-// (see README). The free-consultation and apply buttons already go to Bec's
-// existing JotForms, so no real lead is lost meanwhile.
-export const FORM_LIVE = false
+// Live: leads are emailed to Bec through the ReviewSend lead service.
+export const FORM_LIVE = true
 
 export default function ContactForm({ compact = false, source = 'Contact page', defaultService = '' }) {
   const [status, setStatus] = useState('idle')
 
-  function onSubmit(e) {
+  async function onSubmit(e) {
     e.preventDefault()
-    const data = Object.fromEntries(new FormData(e.currentTarget).entries())
+    const form = e.currentTarget
+    const data = Object.fromEntries(new FormData(form).entries())
     if (data._honey) return
-    setStatus('sent')
-    try { sessionStorage.setItem('bwl_lead', '1') } catch {}
-    if (!FORM_LIVE) console.info('[demo] form not sent', source)
+    delete data._honey
+    setStatus('sending')
+    try {
+      await sendLead('because-we-lift', data, { subject: 'New website inquiry', source })
+      setStatus('sent'); form.reset()
+      try { sessionStorage.setItem('bwl_lead', '1') } catch {}
+    } catch {
+      setStatus('error')
+    }
   }
 
   if (status === 'sent') {
@@ -51,7 +57,8 @@ export default function ContactForm({ compact = false, source = 'Contact page', 
       {!compact && (
         <label>Your goals<textarea name="message" rows="4" placeholder="Get stronger, lose weight sustainably, move without pain, train for HYROX…" /></label>
       )}
-      <button className="btn btn--blue btn--block">{compact ? 'Get a call back' : 'Send message'}</button>
+      <button className="btn btn--blue btn--block" disabled={status === 'sending'}>{status === 'sending' ? 'Sending…' : (compact ? 'Get a call back' : 'Send message')}</button>
+      {status === 'error' && <p className="form__error" role="alert">That didn't go through. Please call or text <a href={business.phoneHref}>{business.phone}</a>.</p>}
       <p className="form__note">Prefer to talk? Call or text <a href={business.phoneHref}>{business.phone}</a> · {business.hoursText}</p>
     </form>
   )
